@@ -1,68 +1,90 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AI-assisted embedded networking diagnostics and release QA portfolio.">
-  <title>reirenova — Embedded Systems & Diagnostics</title>
+  <meta name="description" content="Портфолио reirenova: диагностика сетевых устройств и AI-assisted разработка.">
+  <title>reirenova — диагностика сетевых устройств</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#top">reirenova<span>.</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#work">Selected work</a>
-      <a href="#approach">Approach</a>
-      <a class="language" href="index-ru.html" lang="ru">RU</a>
+    <nav aria-label="Основная навигация">
+      <a href="#experience">Мой вклад</a>
+      <a href="#demo">Демо</a>
+      <a class="language" href="index-en.html" lang="en">EN</a>
     </nav>
   </header>
   <main id="top">
     <section class="hero">
-      <p class="eyebrow">AI-assisted engineering · embedded networks · release QA</p>
-      <h1>I turn hard-to-debug device problems into <em>repeatable checks.</em></h1>
-      <p class="lede">I work across device diagnostics, Wi-Fi connectivity, service health, and IoT integration. I use AI to speed up exploration and documentation, then apply engineering judgment to make the result useful.</p>
-      <a class="button" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+      <p class="eyebrow">Сетевые устройства · диагностика · AI-assisted разработка</p>
+      <h1>Я превращаю сетевые сбои в <em>понятный план проверки.</em></h1>
+      <p class="lede">Работал с диагностикой роутеров и IoT-сервисов: собирал нужные признаки, сравнивал проблемные устройства с исправными и документировал порядок проверки. AI помогал мне готовить и улучшать скрипты и документацию.</p>
+      <a class="button" href="#experience">Что я сделал <span aria-hidden="true">↓</span></a>
       <div class="hero-mark" aria-hidden="true"><span>01</span><span>02</span><span>03</span></div>
     </section>
-    <section class="section" id="work">
+
+    <section class="section" id="experience">
       <div class="section-heading">
-        <p class="eyebrow">Selected work</p>
-        <h2>From symptoms to a clear next step.</h2>
+        <p class="eyebrow">Мой вклад</p>
+        <h2>Не просто «подключено», а где именно оборвалась связь.</h2>
       </div>
       <div class="cards">
         <article class="card card-feature">
-          <div class="card-top"><span class="number">01</span><span class="pill">Python · synthetic data</span></div>
-          <h3>Connected device snapshot analyzer</h3>
-          <p>An offline demo that checks connectivity in stages, highlights the first weak point, and suggests what to inspect next.</p>
-          <a href="demo/routecheck.py">View the analyzer <span aria-hidden="true">↗</span></a>
+          <div class="card-top"><span class="number">01</span><span class="pill">Диагностика</span></div>
+          <h3>Разложил сетевую проверку на шаги</h3>
+          <p>Сопоставлял состояние Wi-Fi, адрес устройства, доступность шлюза и интернета, затем проверял связь с сервисом. Так проще увидеть участок сбоя.</p>
         </article>
         <article class="card">
-          <div class="card-top"><span class="number">02</span><span class="pill">QA · embedded systems</span></div>
-          <h3>Synthetic snapshot</h3>
-          <p>A made-up input file that shows the analyzer's expected format.</p>
-          <a href="examples/snapshot.json">View the sample <span aria-hidden="true">↗</span></a>
+          <div class="card-top"><span class="number">02</span><span class="pill">Разбор неисправности</span></div>
+          <h3>Сравнивал проблемные и исправные устройства</h3>
+          <p>Искал причину по наблюдаемым симптомам, фиксировал выводы и превращал найденное в повторяемую инструкцию для следующей диагностики.</p>
         </article>
         <article class="card">
-          <div class="card-top"><span class="number">03</span><span class="pill">Field diagnostics</span></div>
-          <h3>AI-assisted workflow</h3>
-          <p>Correlate interface state, addressing, gateway reachability, internet access, and telemetry instead of trusting one connected indicator.</p>
-          <a href="#approach">How I work <span aria-hidden="true">↗</span></a>
+          <div class="card-top"><span class="number">03</span><span class="pill">Проверка релизов</span></div>
+          <h3>Документировал ручные проверки</h3>
+          <p>Описывал, как проверить устройство после обновления, интеграцию с сервисом и восстановление после потери соединения или перезапуска.</p>
         </article>
       </div>
     </section>
+
+    <section class="section" id="demo">
+      <div class="section-heading">
+        <p class="eyebrow">Что опубликовано в этом репозитории</p>
+        <h2>Небольшое демо на вымышленных данных.</h2>
+      </div>
+      <div class="approach">
+        <div>
+          <p class="eyebrow">Входные данные</p>
+          <pre class="sample">Wi-Fi: работает
+Адрес: получен
+Шлюз: доступен
+Интернет: нет
+Телеметрия: устарела</pre>
+        </div>
+        <div class="approach-copy">
+          <p>Python-скрипт читает такой пример из JSON и подсказывает следующий шаг: проверить маршрут до интернета. Это демонстрация подхода, а не программа управления роутером.</p>
+          <p>Скрипт работает офлайн. В репозитории нет рабочих логов, конфигураций, списка устройств или кода компании.</p>
+          <p class="demo-links"><a href="demo/routecheck.py">Посмотреть скрипт ↗</a><br><a href="examples/snapshot.json">Посмотреть пример данных ↗</a></p>
+          <p class="run-hint">Запуск: <code>python3 demo/routecheck.py examples/snapshot.json</code></p>
+        </div>
+      </div>
+    </section>
+
     <section class="approach" id="approach">
       <div>
-        <p class="eyebrow">How I work</p>
-        <h2>AI helps me move faster.<br><em>Engineering judgment sets the direction.</em></h2>
+        <p class="eyebrow">Как я использую AI</p>
+        <h2>AI помогает с черновиками.<br><em>Диагностические решения принимаю я.</em></h2>
       </div>
       <div class="approach-copy">
-        <p>I use AI to explore hypotheses, draft scripts, and organize documentation. I define the question, choose what evidence matters, and review the output against the system and the intended use.</p>
-        <p>This demo uses synthetic data. It does not connect to devices or contain production configuration.</p>
+        <p>Я задаю вопрос, выбираю, какие признаки проверить, сопоставляю результаты и решаю, что делать дальше. AI помогает быстрее подготовить варианты скриптов и документации.</p>
+        <p>Публичное демо написано отдельно и использует только синтетический пример. Оно не содержит рабочий исходный код.</p>
       </div>
     </section>
     <footer>
-      <p>reirenova <span>·</span> Embedded systems & diagnostics</p>
-      <a href="index-ru.html" lang="ru">Русская версия</a>
+      <p>reirenova <span>·</span> Диагностика сетевых устройств</p>
+      <a href="index-en.html" lang="en">English version</a>
     </footer>
   </main>
 </body>

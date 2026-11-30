@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="reirenova portfolio: network device diagnostics and AI-assisted engineering.">
+  <title>reirenova — Network device diagnostics</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">reirenova<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#experience">My contribution</a>
+      <a href="#demo">Demo</a>
+      <a class="language" href="index.html" lang="ru">RU</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Connected devices · diagnostics · AI-assisted engineering</p>
+      <h1>I turn network failures into <em>a clear troubleshooting plan.</em></h1>
+      <p class="lede">I worked on router and IoT service diagnostics: collecting useful signals, comparing affected devices with healthy ones, and documenting repeatable checks. AI helped me draft and improve scripts and documentation.</p>
+      <a class="button" href="#experience">What I did <span aria-hidden="true">↓</span></a>
+      <div class="hero-mark" aria-hidden="true"><span>01</span><span>02</span><span>03</span></div>
+    </section>
+    <section class="section" id="experience">
+      <div class="section-heading">
+        <p class="eyebrow">My contribution</p>
+        <h2>Not just “connected”—where did the connection fail?</h2>
+      </div>
+      <div class="cards">
+        <article class="card card-feature">
+          <div class="card-top"><span class="number">01</span><span class="pill">Diagnostics</span></div>
+          <h3>Turned network checks into clear steps</h3>
+          <p>I correlated Wi-Fi state, device addressing, gateway and internet reachability, then checked service connectivity to narrow down the failing part.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="number">02</span><span class="pill">Troubleshooting</span></div>
+          <h3>Compared affected and healthy devices</h3>
+          <p>I used observed symptoms to isolate likely causes, documented findings, and turned them into repeatable guidance for future investigations.</p>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="number">03</span><span class="pill">Release checks</span></div>
+          <h3>Documented manual validation</h3>
+          <p>I described checks for devices after upgrades, service integration, and recovery after connection loss or restart.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="demo">
+      <div class="section-heading">
+        <p class="eyebrow">What is in this repository</p>
+        <h2>A small demo with fictional data.</h2>
+      </div>
+      <div class="approach">
+        <div>
+          <p class="eyebrow">Input example</p>
+          <pre class="sample">Wi-Fi: up
+Address: assigned
+Gateway: reachable
+Internet: unavailable
+Telemetry: stale</pre>
+        </div>
+        <div class="approach-copy">
+          <p>The Python script reads this kind of JSON snapshot and suggests the next check: inspect the route to the internet. This demonstrates the approach; it is not router-management software.</p>
+          <p>It runs offline. The repository contains no work logs, configurations, device list, or company source code.</p>
+          <p class="demo-links"><a href="demo/routecheck.py">View the script ↗</a><br><a href="examples/snapshot.json">View the sample input ↗</a></p>
+          <p class="run-hint">Run: <code>python3 demo/routecheck.py examples/snapshot.json</code></p>
+        </div>
+      </div>
+    </section>
+    <section class="approach" id="approach">
+      <div>
+        <p class="eyebrow">How I use AI</p>
+        <h2>AI helps with drafts.<br><em>I make the diagnostic decisions.</em></h2>
+      </div>
+      <div class="approach-copy">
+        <p>I frame the question, choose which signals to check, compare the results, and decide what to do next. AI helps me draft script and documentation options faster.</p>
+        <p>The public demo was written separately and uses a synthetic example. It does not contain work source code.</p>
+      </div>
+    </section>
+    <footer>
+      <p>reirenova <span>·</span> Network device diagnostics</p>
+      <a href="index.html" lang="ru">Русская версия</a>
+    </footer>
+  </main>
+</body>
+</html>
