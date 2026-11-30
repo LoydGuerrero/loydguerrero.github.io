@@ -1,0 +1,13 @@
+{
+  "sample_data": true,
+  "label": "synthetic-uplink-interruption",
+  "checks": {
+    "uplink": "up",
+    "address": "assigned",
+    "gateway": "reachable",
+    "internet": "unreachable",
+    "telemetry": "stale"
+  },
+  "telemetry_age_seconds": 900,
+  "telemetry_stale_after_seconds": 120
+}
