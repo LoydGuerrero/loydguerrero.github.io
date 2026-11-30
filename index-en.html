@@ -18,36 +18,36 @@
   </header>
   <main id="top">
     <section class="hero">
-      <p class="eyebrow">Router firmware · AI-assisted development · testing</p>
-      <h1>I fixed firmware, rebuilt it, and tested it on the router.</h1>
-      <p class="lede">I worked with AI on firmware fixes, rebuilds, and validation. The chat helped set up test harnesses; I ran checks on the device and reviewed logs and telemetry. I also built separate diagnostic tools.</p>
+      <p class="eyebrow">OpenWrt · firmware builds · AI-assisted QA</p>
+      <h1>Fix → rebuild firmware → test on the real router.</h1>
+      <p class="lede">I worked with AI on C++ fixes for a custom OpenWrt firmware. I set up repeatable package and image builds with the SDK/Docker, deployed changes to the device, and ran smoke/regression checks while reviewing logs and telemetry.</p>
       <a class="button" href="router-qa-en.html">See how it worked <span aria-hidden="true">↗</span></a>
-      <p class="truth-note">The core workflow was “fix → rebuild → harness → test on device.” Firmware source and internal harnesses were not copied into this public repository.</p>
+      <p class="truth-note">This public page shows the workflow and types of checks. Firmware source, build environment, harnesses, internal commands, and logs were not published.</p>
     </section>
 
     <section class="section" id="work">
-        <div class="section-heading"><p class="eyebrow">My contribution</p><h2>From a firmware defect to a verified change.</h2></div>
+        <div class="section-heading"><p class="eyebrow">My contribution</p><h2>What the work actually included.</h2></div>
       <div class="cards">
-        <article class="card card-feature"><div class="card-top"><span class="number">01</span><span class="pill">AI · firmware</span></div><h3>Fix and rebuild</h3><p>I used AI while working through firmware issues, rebuilt the package, and checked changes on the router.</p></article>
-        <article class="card"><div class="card-top"><span class="number">02</span><span class="pill">Test harness</span></div><h3>Repeatable fix validation</h3><p>The AI chat helped set up harnesses for running checks. I tested on the device and used the results for the next iteration.</p></article>
-        <article class="card"><div class="card-top"><span class="number">03</span><span class="pill">Diagnostics · QA</span></div><h3>Logs, telemetry, and QA layers</h3><p>I built shell diagnostics and a Python session monitor, and structured checks for the device, integration, and user journey.</p></article>
+        <article class="card card-feature"><div class="card-top"><span class="number">01</span><span class="pill">OpenWrt SDK · Docker</span></div><h3>Build package and image</h3><p>Cross-compiled a C++ service for the target router and assembled both an update package and a full firmware image in a container environment.</p></article>
+        <article class="card"><div class="card-top"><span class="number">02</span><span class="pill">Build/deploy harness</span></div><h3>Deploy and smoke-test</h3><p>Prepared scripts to upload packages or images, install updates, and collect results. Then checked service startup, network, reboot, and recovery.</p></article>
+        <article class="card"><div class="card-top"><span class="number">03</span><span class="pill">Bug fixes · regression</span></div><h3>Validate behavior after fixes</h3><p>Fixed stale connected-device status after reboot and in periodic updates, then rechecked the changes against smoke/regression plans.</p></article>
       </div>
     </section>
 
     <section class="section workflow" aria-labelledby="workflow-title">
-      <div class="section-heading"><p class="eyebrow">Workflow</p><h2 id="workflow-title">The fix-and-test loop</h2></div>
+      <div class="section-heading"><p class="eyebrow">Workflow</p><h2 id="workflow-title">My build-and-validation loop</h2></div>
       <div class="pipeline" role="list" aria-label="Diagnostics and QA workflow">
-        <div class="step" role="listitem"><span>01</span><strong>Find the defect</strong><small>Symptoms, logs, telemetry</small></div>
-        <div class="step" role="listitem"><span>02</span><strong>Prepare a fix</strong><small>Work with AI on the change</small></div>
-        <div class="step" role="listitem"><span>03</span><strong>Rebuild</strong><small>Prepare a version for testing</small></div>
-        <div class="step" role="listitem"><span>04</span><strong>Validate</strong><small>Harness, device, new evidence</small></div>
+        <div class="step" role="listitem"><span>01</span><strong>Diagnose</strong><small>Code, symptoms, device logs</small></div>
+        <div class="step" role="listitem"><span>02</span><strong>Fix with AI</strong><small>Change service behavior</small></div>
+        <div class="step" role="listitem"><span>03</span><strong>Build</strong><small>Package or firmware image</small></div>
+        <div class="step" role="listitem"><span>04</span><strong>Deploy and test</strong><small>Smoke, regression, telemetry</small></div>
       </div>
-      <p class="section-note">If a check exposed another issue, the loop continued: refine the fix, rebuild, and run the harness on the router again.</p>
+      <p class="section-note">If a check found another issue, I returned to the logs and repeated the cycle: adjust the fix, rebuild, install, and run the checks again.</p>
     </section>
 
     <section class="approach" id="approach">
-      <div><p class="eyebrow">How I used AI</p><h2>AI helped with fixes and harnesses.<br><em>I drove the test loop.</em></h2></div>
-      <div class="approach-copy"><p>I investigated symptoms, worked with AI on firmware fixes, rebuilt and tested changes on the router. The AI chat helped set up test harnesses; I reviewed results and chose the next change.</p><p>This public repository contains an anonymized case description only. Firmware source, harnesses, build configuration, test cases, reports, and company data were not copied here.</p><p><a class="text-link" href="router-qa-en.html">Read the detailed case study ↗</a></p></div>
+      <div><p class="eyebrow">How I used AI</p><h2>AI accelerated builds and tests.<br><em>I drove the work from bug to result.</em></h2></div>
+      <div class="approach-copy"><p>I diagnosed issues in a C++ service, worked with AI on changes and test setup, built the package or image, installed it on the router, and reviewed the test results.</p><p>This public repository contains an anonymized case description only. Firmware source, build environment, harnesses, internal commands, test cases, and company data were not copied here.</p><p><a class="text-link" href="router-qa-en.html">Read the detailed case study ↗</a></p></div>
     </section>
     <footer><p>reirenova <span>·</span> Router diagnostics and QA</p><a href="index.html" lang="ru">Русская версия</a></footer>
   </main>
