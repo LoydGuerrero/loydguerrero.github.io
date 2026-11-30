@@ -20,29 +20,29 @@
     <section class="hero">
       <p class="eyebrow">Routers · diagnostics · release QA · AI-assisted</p>
       <h1>I made router checks <em>repeatable.</em></h1>
-      <p class="lede">I built shell tools that checked device reachability, service state, networking, and logs in one run, then saved the results as a report. I also organized release checks into clear layers: device, integration, and user journey.</p>
+      <p class="lede">I built shell tools for device diagnostics and a Python tool that recorded telemetry changes during a test session. I also organized release checks into clear layers: device, integration, and user journey.</p>
       <a class="button" href="router-qa-en.html">See how it worked <span aria-hidden="true">↗</span></a>
-      <p class="truth-note">To be precise: scripts automated data and log collection. Acceptance checks on the device remained manual; this was not an autonomous E2E test runner.</p>
+      <p class="truth-note">I automated diagnostic collection and telemetry monitoring. A person performed the test scenario and device acceptance; this was not a fully autonomous test runner.</p>
     </section>
 
     <section class="section" id="work">
       <div class="section-heading"><p class="eyebrow">My contribution</p><h2>From scattered commands to a repeatable workflow.</h2></div>
       <div class="cards">
-        <article class="card card-feature"><div class="card-top"><span class="number">01</span><span class="pill">Diagnostics</span></div><h3>Router health snapshot</h3><p>One run checked device reachability, service state, Wi-Fi and networking, system logs, and basic system health. The result could be saved for later review.</p></article>
-        <article class="card"><div class="card-top"><span class="number">02</span><span class="pill">Troubleshooting</span></div><h3>Faster access to useful logs</h3><p>I added service-focused checks and filters for logs by component and message level to narrow down where to investigate.</p></article>
+        <article class="card card-feature"><div class="card-top"><span class="number">01</span><span class="pill">Shell · diagnostics</span></div><h3>Router health snapshot</h3><p>One run checked device reachability, services, Wi-Fi and networking, system logs, and basic system health. Results were saved as a report.</p></article>
+        <article class="card"><div class="card-top"><span class="number">02</span><span class="pill">Python · monitoring</span></div><h3>Test-session telemetry monitor</h3><p>The script sampled telemetry at intervals, recorded timestamped observations, and calculated session duration and traffic-counter changes.</p></article>
         <article class="card"><div class="card-top"><span class="number">03</span><span class="pill">Release QA</span></div><h3>A layered validation plan</h3><p>I split manual acceptance into checks for the device and firmware, service integration, and the complete user journey.</p></article>
       </div>
     </section>
 
     <section class="section workflow" aria-labelledby="workflow-title">
-      <div class="section-heading"><p class="eyebrow">Workflow</p><h2 id="workflow-title">From a failure report to a verified fix</h2></div>
+      <div class="section-heading"><p class="eyebrow">Workflow</p><h2 id="workflow-title">From a test action to a reviewable result</h2></div>
       <div class="pipeline" role="list" aria-label="Diagnostics and QA workflow">
-        <div class="step" role="listitem"><span>01</span><strong>Symptom</strong><small>What is failing</small></div>
-        <div class="step" role="listitem"><span>02</span><strong>Collect data</strong><small>Device state and logs</small></div>
-        <div class="step" role="listitem"><span>03</span><strong>Localize</strong><small>Device, integration, or journey</small></div>
-        <div class="step" role="listitem"><span>04</span><strong>Re-check</strong><small>Right QA layer after the fix</small></div>
+        <div class="step" role="listitem"><span>01</span><strong>Test action</strong><small>A person performs the scenario</small></div>
+        <div class="step" role="listitem"><span>02</span><strong>Diagnostics</strong><small>Router state and logs</small></div>
+        <div class="step" role="listitem"><span>03</span><strong>Telemetry samples</strong><small>Changes over time and per session</small></div>
+        <div class="step" role="listitem"><span>04</span><strong>Review result</strong><small>Against the layered QA plan</small></div>
       </div>
-      <p class="section-note">Diagnostic collection was automated. A person ran the behavior checks on real hardware using the test plan.</p>
+      <p class="section-note">The tools automated data collection and metric calculations. A person performed the scenario and made the pass/fail decision.</p>
     </section>
 
     <section class="approach" id="approach">

@@ -20,9 +20,9 @@
     <section class="hero">
       <p class="eyebrow">Роутеры · диагностика · релизный QA · AI-assisted</p>
       <h1>Сделал проверку роутеров <em>повторяемой.</em></h1>
-      <p class="lede">Собрал shell-инструменты, которые одной командой проверяли доступность устройства, состояние сервисов, сети и журналов, а результат сохраняли в отчёт. Релизные проверки разложил по уровням: устройство, интеграция и пользовательский сценарий.</p>
+      <p class="lede">Собрал shell-инструменты для диагностики и Python-инструмент, который записывал изменения телеметрии во время тестовой сессии. Релизные проверки описал по уровням: устройство, интеграция и пользовательский сценарий.</p>
       <a class="button" href="router-qa.html">Посмотреть, как это работало <span aria-hidden="true">↗</span></a>
-      <p class="truth-note">Важно: скрипты автоматизировали сбор данных и логов. Приёмочные проверки на устройстве оставались ручными — это не автономный E2E-тест раннер.</p>
+      <p class="truth-note">Автоматизировал сбор диагностики и наблюдение за телеметрией. Тестовый сценарий и приёмку на устройстве выполнял человек — это не полный автономный тест-раннер.</p>
     </section>
 
     <section class="section" id="work">
@@ -32,14 +32,14 @@
       </div>
       <div class="cards">
         <article class="card card-feature">
-          <div class="card-top"><span class="number">01</span><span class="pill">Сбор диагностики</span></div>
+          <div class="card-top"><span class="number">01</span><span class="pill">Shell · диагностика</span></div>
           <h3>Снимок состояния роутера</h3>
-          <p>Один запуск собирал доступность устройства, состояние сервисов, Wi-Fi и сети, системные журналы и базовую информацию о системе. Результат можно было сохранить для разбора.</p>
+          <p>Один запуск проверял доступность устройства, сервисы, Wi-Fi и сеть, системные журналы и базовое состояние системы. Результат сохранялся в отчёт.</p>
         </article>
         <article class="card">
-          <div class="card-top"><span class="number">02</span><span class="pill">Поиск причины</span></div>
-          <h3>Быстрый переход к нужным логам</h3>
-          <p>Добавил проверки отдельных сервисов и фильтрацию журналов по компоненту и уровню сообщения, чтобы быстрее понять, где искать причину сбоя.</p>
+          <div class="card-top"><span class="number">02</span><span class="pill">Python · наблюдение</span></div>
+          <h3>Мониторинг тестовой сессии</h3>
+          <p>Скрипт снимал телеметрию через заданные интервалы, записывал временные точки и считал длительность сессии и изменение счётчиков трафика.</p>
         </article>
         <article class="card">
           <div class="card-top"><span class="number">03</span><span class="pill">Релизный QA</span></div>
@@ -52,15 +52,15 @@
     <section class="section workflow" aria-labelledby="workflow-title">
       <div class="section-heading">
         <p class="eyebrow">Рабочий процесс</p>
-        <h2 id="workflow-title">От сбоя до проверки исправления</h2>
+      <h2 id="workflow-title">От тестового действия до проверяемого результата</h2>
       </div>
       <div class="pipeline" role="list" aria-label="Процесс диагностики и QA">
-        <div class="step" role="listitem"><span>01</span><strong>Симптом</strong><small>Что именно не работает</small></div>
-        <div class="step" role="listitem"><span>02</span><strong>Сбор данных</strong><small>Состояние и логи устройства</small></div>
-        <div class="step" role="listitem"><span>03</span><strong>Локализация</strong><small>Устройство, интеграция или сценарий</small></div>
-        <div class="step" role="listitem"><span>04</span><strong>Повторная проверка</strong><small>Нужный уровень QA после исправления</small></div>
+        <div class="step" role="listitem"><span>01</span><strong>Тестовое действие</strong><small>Человек выполняет сценарий</small></div>
+        <div class="step" role="listitem"><span>02</span><strong>Диагностика</strong><small>Состояние роутера и журналы</small></div>
+        <div class="step" role="listitem"><span>03</span><strong>Снимки телеметрии</strong><small>Изменения во времени и по сессии</small></div>
+        <div class="step" role="listitem"><span>04</span><strong>Сверка результата</strong><small>По уровневому QA-плану</small></div>
       </div>
-      <p class="section-note">Сбор диагностических данных был автоматизирован. Проверку поведения на реальном устройстве выполнял человек по тест-плану.</p>
+      <p class="section-note">Инструменты автоматизировали сбор наблюдений и расчёт показателей. Сам тестовый сценарий и решение pass/fail оставались за человеком.</p>
     </section>
 
     <section class="approach" id="approach">
