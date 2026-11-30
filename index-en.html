@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="reirenova case study: router diagnostics automation and release QA planning.">
-  <title>reirenova — Router diagnostics and QA</title>
+  <meta name="description" content="reirenova case study: AI-assisted router firmware fixes, rebuilds, and testing.">
+  <title>reirenova — Router firmware and testing</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -18,36 +18,36 @@
   </header>
   <main id="top">
     <section class="hero">
-      <p class="eyebrow">Routers · diagnostics · release QA · AI-assisted</p>
-      <h1>I made router checks <em>repeatable.</em></h1>
-      <p class="lede">I built shell tools for device diagnostics and a Python tool that recorded telemetry changes during a test session. I also organized release checks into clear layers: device, integration, and user journey.</p>
+      <p class="eyebrow">Router firmware · AI-assisted development · testing</p>
+      <h1>I fixed firmware, rebuilt it, and tested it on the router.</h1>
+      <p class="lede">I worked with AI on firmware fixes, rebuilds, and validation. The chat helped set up test harnesses; I ran checks on the device and reviewed logs and telemetry. I also built separate diagnostic tools.</p>
       <a class="button" href="router-qa-en.html">See how it worked <span aria-hidden="true">↗</span></a>
-      <p class="truth-note">I automated diagnostic collection and telemetry monitoring. A person performed the test scenario and device acceptance; this was not a fully autonomous test runner.</p>
+      <p class="truth-note">The core workflow was “fix → rebuild → harness → test on device.” Firmware source and internal harnesses were not copied into this public repository.</p>
     </section>
 
     <section class="section" id="work">
-      <div class="section-heading"><p class="eyebrow">My contribution</p><h2>From scattered commands to a repeatable workflow.</h2></div>
+        <div class="section-heading"><p class="eyebrow">My contribution</p><h2>From a firmware defect to a verified change.</h2></div>
       <div class="cards">
-        <article class="card card-feature"><div class="card-top"><span class="number">01</span><span class="pill">Shell · diagnostics</span></div><h3>Router health snapshot</h3><p>One run checked device reachability, services, Wi-Fi and networking, system logs, and basic system health. Results were saved as a report.</p></article>
-        <article class="card"><div class="card-top"><span class="number">02</span><span class="pill">Python · monitoring</span></div><h3>Test-session telemetry monitor</h3><p>The script sampled telemetry at intervals, recorded timestamped observations, and calculated session duration and traffic-counter changes.</p></article>
-        <article class="card"><div class="card-top"><span class="number">03</span><span class="pill">Release QA</span></div><h3>A layered validation plan</h3><p>I split manual acceptance into checks for the device and firmware, service integration, and the complete user journey.</p></article>
+        <article class="card card-feature"><div class="card-top"><span class="number">01</span><span class="pill">AI · firmware</span></div><h3>Fix and rebuild</h3><p>I used AI while working through firmware issues, rebuilt the package, and checked changes on the router.</p></article>
+        <article class="card"><div class="card-top"><span class="number">02</span><span class="pill">Test harness</span></div><h3>Repeatable fix validation</h3><p>The AI chat helped set up harnesses for running checks. I tested on the device and used the results for the next iteration.</p></article>
+        <article class="card"><div class="card-top"><span class="number">03</span><span class="pill">Diagnostics · QA</span></div><h3>Logs, telemetry, and QA layers</h3><p>I built shell diagnostics and a Python session monitor, and structured checks for the device, integration, and user journey.</p></article>
       </div>
     </section>
 
     <section class="section workflow" aria-labelledby="workflow-title">
-      <div class="section-heading"><p class="eyebrow">Workflow</p><h2 id="workflow-title">From a test action to a reviewable result</h2></div>
+      <div class="section-heading"><p class="eyebrow">Workflow</p><h2 id="workflow-title">The fix-and-test loop</h2></div>
       <div class="pipeline" role="list" aria-label="Diagnostics and QA workflow">
-        <div class="step" role="listitem"><span>01</span><strong>Test action</strong><small>A person performs the scenario</small></div>
-        <div class="step" role="listitem"><span>02</span><strong>Diagnostics</strong><small>Router state and logs</small></div>
-        <div class="step" role="listitem"><span>03</span><strong>Telemetry samples</strong><small>Changes over time and per session</small></div>
-        <div class="step" role="listitem"><span>04</span><strong>Review result</strong><small>Against the layered QA plan</small></div>
+        <div class="step" role="listitem"><span>01</span><strong>Find the defect</strong><small>Symptoms, logs, telemetry</small></div>
+        <div class="step" role="listitem"><span>02</span><strong>Prepare a fix</strong><small>Work with AI on the change</small></div>
+        <div class="step" role="listitem"><span>03</span><strong>Rebuild</strong><small>Prepare a version for testing</small></div>
+        <div class="step" role="listitem"><span>04</span><strong>Validate</strong><small>Harness, device, new evidence</small></div>
       </div>
-      <p class="section-note">The tools automated data collection and metric calculations. A person performed the scenario and made the pass/fail decision.</p>
+      <p class="section-note">If a check exposed another issue, the loop continued: refine the fix, rebuild, and run the harness on the router again.</p>
     </section>
 
     <section class="approach" id="approach">
-      <div><p class="eyebrow">How I used AI</p><h2>AI helped write the tools.<br><em>I shaped the checks.</em></h2></div>
-      <div class="approach-copy"><p>I defined the symptoms and checks, used AI for shell script and documentation drafts, and applied the workflow during device troubleshooting.</p><p>This public repository contains an anonymized case description only. Work scripts, test plans, reports, configurations, and company data were not copied here.</p><p><a class="text-link" href="router-qa-en.html">Read the detailed case study ↗</a></p></div>
+      <div><p class="eyebrow">How I used AI</p><h2>AI helped with fixes and harnesses.<br><em>I drove the test loop.</em></h2></div>
+      <div class="approach-copy"><p>I investigated symptoms, worked with AI on firmware fixes, rebuilt and tested changes on the router. The AI chat helped set up test harnesses; I reviewed results and chose the next change.</p><p>This public repository contains an anonymized case description only. Firmware source, harnesses, build configuration, test cases, reports, and company data were not copied here.</p><p><a class="text-link" href="router-qa-en.html">Read the detailed case study ↗</a></p></div>
     </section>
     <footer><p>reirenova <span>·</span> Router diagnostics and QA</p><a href="index.html" lang="ru">Русская версия</a></footer>
   </main>
