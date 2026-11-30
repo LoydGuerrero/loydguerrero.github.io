@@ -3,86 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="reirenova portfolio: network device diagnostics and AI-assisted engineering.">
-  <title>reirenova — Network device diagnostics</title>
+  <meta name="description" content="reirenova case study: router diagnostics automation and release QA planning.">
+  <title>reirenova — Router diagnostics and QA</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#top">reirenova<span>.</span></a>
     <nav aria-label="Main navigation">
-      <a href="#experience">My contribution</a>
-      <a href="#demo">Demo</a>
+      <a href="#work">My work</a>
+      <a href="router-qa-en.html">Full case study</a>
       <a class="language" href="index.html" lang="ru">RU</a>
     </nav>
   </header>
   <main id="top">
     <section class="hero">
-      <p class="eyebrow">Connected devices · diagnostics · AI-assisted engineering</p>
-      <h1>I turn network failures into <em>a clear troubleshooting plan.</em></h1>
-      <p class="lede">I worked on router and IoT service diagnostics: collecting useful signals, comparing affected devices with healthy ones, and documenting repeatable checks. AI helped me draft and improve scripts and documentation.</p>
-      <a class="button" href="#experience">What I did <span aria-hidden="true">↓</span></a>
-      <div class="hero-mark" aria-hidden="true"><span>01</span><span>02</span><span>03</span></div>
+      <p class="eyebrow">Routers · diagnostics · release QA · AI-assisted</p>
+      <h1>I made router checks <em>repeatable.</em></h1>
+      <p class="lede">I built shell tools that checked device reachability, service state, networking, and logs in one run, then saved the results as a report. I also organized release checks into clear layers: device, integration, and user journey.</p>
+      <a class="button" href="router-qa-en.html">See how it worked <span aria-hidden="true">↗</span></a>
+      <p class="truth-note">To be precise: scripts automated data and log collection. Acceptance checks on the device remained manual; this was not an autonomous E2E test runner.</p>
     </section>
-    <section class="section" id="experience">
-      <div class="section-heading">
-        <p class="eyebrow">My contribution</p>
-        <h2>Not just “connected”—where did the connection fail?</h2>
-      </div>
+
+    <section class="section" id="work">
+      <div class="section-heading"><p class="eyebrow">My contribution</p><h2>From scattered commands to a repeatable workflow.</h2></div>
       <div class="cards">
-        <article class="card card-feature">
-          <div class="card-top"><span class="number">01</span><span class="pill">Diagnostics</span></div>
-          <h3>Turned network checks into clear steps</h3>
-          <p>I correlated Wi-Fi state, device addressing, gateway and internet reachability, then checked service connectivity to narrow down the failing part.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="number">02</span><span class="pill">Troubleshooting</span></div>
-          <h3>Compared affected and healthy devices</h3>
-          <p>I used observed symptoms to isolate likely causes, documented findings, and turned them into repeatable guidance for future investigations.</p>
-        </article>
-        <article class="card">
-          <div class="card-top"><span class="number">03</span><span class="pill">Release checks</span></div>
-          <h3>Documented manual validation</h3>
-          <p>I described checks for devices after upgrades, service integration, and recovery after connection loss or restart.</p>
-        </article>
+        <article class="card card-feature"><div class="card-top"><span class="number">01</span><span class="pill">Diagnostics</span></div><h3>Router health snapshot</h3><p>One run checked device reachability, service state, Wi-Fi and networking, system logs, and basic system health. The result could be saved for later review.</p></article>
+        <article class="card"><div class="card-top"><span class="number">02</span><span class="pill">Troubleshooting</span></div><h3>Faster access to useful logs</h3><p>I added service-focused checks and filters for logs by component and message level to narrow down where to investigate.</p></article>
+        <article class="card"><div class="card-top"><span class="number">03</span><span class="pill">Release QA</span></div><h3>A layered validation plan</h3><p>I split manual acceptance into checks for the device and firmware, service integration, and the complete user journey.</p></article>
       </div>
     </section>
-    <section class="section" id="demo">
-      <div class="section-heading">
-        <p class="eyebrow">What is in this repository</p>
-        <h2>A small demo with fictional data.</h2>
+
+    <section class="section workflow" aria-labelledby="workflow-title">
+      <div class="section-heading"><p class="eyebrow">Workflow</p><h2 id="workflow-title">From a failure report to a verified fix</h2></div>
+      <div class="pipeline" role="list" aria-label="Diagnostics and QA workflow">
+        <div class="step" role="listitem"><span>01</span><strong>Symptom</strong><small>What is failing</small></div>
+        <div class="step" role="listitem"><span>02</span><strong>Collect data</strong><small>Device state and logs</small></div>
+        <div class="step" role="listitem"><span>03</span><strong>Localize</strong><small>Device, integration, or journey</small></div>
+        <div class="step" role="listitem"><span>04</span><strong>Re-check</strong><small>Right QA layer after the fix</small></div>
       </div>
-      <div class="approach">
-        <div>
-          <p class="eyebrow">Input example</p>
-          <pre class="sample">Wi-Fi: up
-Address: assigned
-Gateway: reachable
-Internet: unavailable
-Telemetry: stale</pre>
-        </div>
-        <div class="approach-copy">
-          <p>The Python script reads this kind of JSON snapshot and suggests the next check: inspect the route to the internet. This demonstrates the approach; it is not router-management software.</p>
-          <p>It runs offline. The repository contains no work logs, configurations, device list, or company source code.</p>
-          <p class="demo-links"><a href="demo/routecheck.py">View the script ↗</a><br><a href="examples/snapshot.json">View the sample input ↗</a></p>
-          <p class="run-hint">Run: <code>python3 demo/routecheck.py examples/snapshot.json</code></p>
-        </div>
-      </div>
+      <p class="section-note">Diagnostic collection was automated. A person ran the behavior checks on real hardware using the test plan.</p>
     </section>
+
     <section class="approach" id="approach">
-      <div>
-        <p class="eyebrow">How I use AI</p>
-        <h2>AI helps with drafts.<br><em>I make the diagnostic decisions.</em></h2>
-      </div>
-      <div class="approach-copy">
-        <p>I frame the question, choose which signals to check, compare the results, and decide what to do next. AI helps me draft script and documentation options faster.</p>
-        <p>The public demo was written separately and uses a synthetic example. It does not contain work source code.</p>
-      </div>
+      <div><p class="eyebrow">How I used AI</p><h2>AI helped write the tools.<br><em>I shaped the checks.</em></h2></div>
+      <div class="approach-copy"><p>I defined the symptoms and checks, used AI for shell script and documentation drafts, and applied the workflow during device troubleshooting.</p><p>This public repository contains an anonymized case description only. Work scripts, test plans, reports, configurations, and company data were not copied here.</p><p><a class="text-link" href="router-qa-en.html">Read the detailed case study ↗</a></p></div>
     </section>
-    <footer>
-      <p>reirenova <span>·</span> Network device diagnostics</p>
-      <a href="index.html" lang="ru">Русская версия</a>
-    </footer>
+    <footer><p>reirenova <span>·</span> Router diagnostics and QA</p><a href="index.html" lang="ru">Русская версия</a></footer>
   </main>
 </body>
 </html>

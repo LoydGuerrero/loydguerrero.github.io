@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An anonymized reirenova case study on router diagnostics tools and layered manual QA.">
+  <title>Case study: router diagnostics and QA — reirenova</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index-en.html">reirenova<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="index-en.html">Home</a><a href="#process">Workflow</a><a class="language" href="router-qa.html" lang="ru">RU</a></nav>
+  </header>
+  <main id="top">
+    <section class="case-hero">
+      <a class="back-link" href="index-en.html">← Back to home</a>
+      <p class="eyebrow">Anonymized case study · AI-assisted engineering</p>
+      <h1>Router diagnostics and <em>release QA</em></h1>
+      <p class="lede">I automated routine collection of device diagnostics and separately documented how to manually validate changes before release.</p>
+      <div class="tag-row"><span>Shell</span><span>Remote diagnostics</span><span>Manual QA</span><span>AI-assisted</span></div>
+    </section>
+    <section class="case-section"><p class="eyebrow">The challenge</p><h2>Make troubleshooting less ad hoc</h2><p class="case-copy">When a router or a connected service behaved unexpectedly, investigation required collecting device state and finding useful entries in system logs. The checks and release scenarios needed to be repeatable, so each investigation would not start from scratch.</p></section>
+    <section class="case-section" id="process">
+      <p class="eyebrow">My contribution</p><h2>Two parts: diagnostics and acceptance</h2>
+      <div class="case-grid">
+        <article class="case-card"><span class="number">01 · Diagnostic tools</span><h3>Automated first-pass data collection</h3><ul><li>Built one shell run to check device reachability, services, Wi-Fi and networking, system logs, and basic system health.</li><li>Added focused service checks and filters for system logs.</li><li>Saved the output as a report for later review.</li><li>Documented how to investigate from a collected report when direct device access was unavailable.</li></ul></article>
+        <article class="case-card"><span class="number">02 · Release QA</span><h3>Separated manual checks by system boundary</h3><ul><li><strong>Device:</strong> update installation, startup, networking, and recovery from basic failures.</li><li><strong>Integration:</strong> state and command exchange between the device and service.</li><li><strong>User journey:</strong> the complete flow as experienced by a user.</li><li>Documented each layer’s goal and the types of issues it could confirm or rule out.</li></ul></article>
+      </div>
+    </section>
+    <section class="case-section"><p class="eyebrow">The validation flow</p><h2>Collect evidence first, then choose QA depth</h2><div class="pipeline case-pipeline" role="list" aria-label="Work stages"><div class="step" role="listitem"><span>01</span><strong>Observe</strong><small>Request or symptom</small></div><div class="step" role="listitem"><span>02</span><strong>Snapshot</strong><small>Device state and logs</small></div><div class="step" role="listitem"><span>03</span><strong>Locate</strong><small>Device, integration, E2E</small></div><div class="step" role="listitem"><span>04</span><strong>Regress</strong><small>Manual re-check</small></div></div><div class="callout"><strong>Scope of automation</strong><p>Diagnostic data collection and log filtering were automated. Release acceptance remained manual: a person followed the plan on the device and through the user flow. This was not a complete automated test bench.</p></div></section>
+    <section class="case-section"><p class="eyebrow">My role and AI</p><h2>I defined the check structure and used AI as a tool</h2><p class="case-copy">I identified which symptoms to distinguish, what data to collect, and which validation layer to use after a fix. AI helped draft and refine shell scripts and documentation. The result was a repeatable diagnostic run, a report, troubleshooting guidance, and a layered manual QA plan.</p></section>
+    <section class="case-section public-boundary"><p class="eyebrow">Public version</p><h2>What is published here</h2><p class="case-copy">This case describes my contribution at a general level. It contains no work scripts, test cases, reports, company or product names, device addresses, logs, configurations, or identifiers. No internal files were copied into this public repository.</p><a class="button" href="index-en.html">Back to home <span aria-hidden="true">↗</span></a></section>
+    <footer><p>reirenova <span>·</span> Anonymized case study</p><a href="router-qa.html" lang="ru">Русская версия</a></footer>
+  </main>
+</body>
+</html>
