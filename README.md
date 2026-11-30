@@ -33,4 +33,4 @@ The demo illustrates generic connectivity checks with a synthetic fixture.
 
 ## Publishing
 
-For a personal GitHub Pages site, create a repository named YOUR-USERNAME.github.io, replace YOUR NAME in both HTML files, then enable Pages from the repository root. No license is included in this draft; choose one only after confirming you can license everything in the repository.
+The live portfolio uses the reirenova.github.io repository. This draft has no license; add one only if you have the right to license every file. No license is included in this draft; choose one only after confirming you can license everything in the repository.
